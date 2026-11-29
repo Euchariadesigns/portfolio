@@ -28,7 +28,7 @@ export type Project = {
     | { kind: "flags" };
 };
 
-// Order of the stack, top to bottom.
+// Every project, in order (the Work page shows them all).
 export const projects: Project[] = [
   {
     id: "margin",
@@ -104,3 +104,8 @@ export const projects: Project[] = [
     icon: { kind: "flags" },
   },
 ];
+
+// The home page's Selected work: the strongest four, best first. Savings Box
+// and Bond are on the Work page ("See all work").
+const HOME: ProjectId[] = ["margin", "goal-savings", "crime-doc", "group-savings"];
+export const homeProjects = HOME.map((id) => projects.find((p) => p.id === id)!);

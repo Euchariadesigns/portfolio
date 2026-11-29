@@ -4,7 +4,7 @@ import { CaretDown } from "@phosphor-icons/react";
 import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { CSSProperties, KeyboardEvent, MouseEvent } from "react";
-import { projects } from "@/lib/projects";
+import { homeProjects as projects } from "@/lib/projects";
 import ProjectIcon from "./ProjectIcon";
 import Visual from "./visuals";
 
