@@ -7,7 +7,7 @@ import SubstackMark from "@/components/SubstackMark";
 import Soon from "@/components/Soon";
 import Stamp from "@/components/Stamp";
 import SiteNav from "@/components/SiteNav";
-import WorkStack from "@/components/WorkStack";
+import WorkCards from "@/components/WorkCards";
 
 export default function Home() {
   return (
@@ -99,7 +99,7 @@ export default function Home() {
           </section>
 
           <section id="work" className="work reveal" style={{ "--r": 3 } as React.CSSProperties} aria-label="Work">
-            <WorkStack />
+            <WorkCards />
           </section>
         </main>
 

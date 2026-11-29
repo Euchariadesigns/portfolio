@@ -12,8 +12,8 @@ export type Project = {
   summary: string;
   org: string;
   year: string;
-  /** A short result beside the title (e.g. "Live · 97 users"). */
-  stat?: string;
+  /** Home card: what she did and what came of it, in her voice. */
+  pitch?: string;
   href: string;
   /** Card colour: Eucharia's pastels. The collapsed card wears it; so do the
       tiles inside the open card. */
@@ -36,7 +36,7 @@ export const projects: Project[] = [
     summary: "Margin helps people get back into the habit of thinking through things.",
     org: "Founder",
     year: "2026",
-    stat: "Live · 97 users in its first week",
+    pitch: "I built an app that helps people get back in the habit of thinking things through, and almost 100 people have already tried it.",
     href: "/work/margin",
     surface: { color: "#F2F7FD" },
     tone: "dark",
@@ -49,6 +49,7 @@ export const projects: Project[] = [
     summary: "Making savings simple for Africans who just want to set money aside without confusion.",
     org: "Ejara",
     year: "2024",
+    pitch: "I designed Goal Savings to make saving simple. 80% of users completed their goals, and it became Ejara's most-used feature.",
     href: "/work/goal-savings",
     surface: { color: "#F6FBF3" },
     tone: "dark",
@@ -61,6 +62,7 @@ export const projects: Project[] = [
     summary: "AI-assisted, care-informed case records for police stations.",
     org: "Solo project",
     year: "2025",
+    pitch: "I designed a system that makes handwritten police statements searchable. Officers who tested it said it would change their work.",
     href: "/work/crime-doc",
     surface: { color: "#FBF8EC" } /* not in the palette yet: a matching butter */,
     tone: "dark",
@@ -73,6 +75,7 @@ export const projects: Project[] = [
     summary: "Making saving together safe, transparent, and stress free.",
     org: "Ejara",
     year: "2024",
+    pitch: "I designed group savings for Ejara: families save towards many goals together, and trusted members approve every withdrawal.",
     href: "/work/group-savings",
     surface: { color: "#F2F7FD" },
     tone: "dark",
