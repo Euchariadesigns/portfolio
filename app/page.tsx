@@ -29,7 +29,7 @@ export default function Home() {
               <div className="reveal" style={{ "--r": 2 } as React.CSSProperties}>
                 <p className="hero-p">
                   Product Designer who ships the code. I specialize in 0&rarr;1 products. I take products from
-                  research to design, and then build them in Claude Code, Lovable and Codex. Most recently I owned design at Verified Graduate Tutors. Before that I designed AI-assisted invoice
+                  research to design to a working build. I&rsquo;m fluent in Claude Code, Lovable and Codex, and Claude Code is my tool of choice. Most recently I owned design at Verified Graduate Tutors. Before that I designed AI-assisted invoice
                   classification at Keepbook, and virtual cards, cross-border payments and{" "}
                   <Peek
                     href="/work/goal-savings"
