@@ -1,5 +1,4 @@
 import PageFade from "@/components/PageFade";
-import { InstagramLogo, TiktokLogo } from "@phosphor-icons/react/dist/ssr";
 import Peek from "@/components/Peek";
 import SayHi from "@/components/SayHi";
 import SiteFooter from "@/components/SiteFooter";
@@ -66,18 +65,8 @@ export default function Home() {
                   </a>{" "}
                   about what I believe, what I&rsquo;ve observed and how I think life should be, and I talk about design,
                   humans and life in general on{" "}
-                  <a className="hl" href="https://www.instagram.com/ukheriah_" target="_blank" rel="noreferrer">
-                    Instagram
-                    <InstagramLogo weight="regular" aria-hidden="true" />
-                  </a>
-                  ,{" "}
                   <a className="hl" href="https://x.com/Euchariadesigns" target="_blank" rel="noreferrer">
                     X
-                  </a>{" "}
-                  and{" "}
-                  <a className="hl" href="https://www.tiktok.com/@ukheriah" target="_blank" rel="noreferrer">
-                    TikTok
-                    <TiktokLogo weight="regular" aria-hidden="true" />
                   </a>
                   . When I&rsquo;m not designing, I&rsquo;m reading, yapping or watching K-drama. Here&rsquo;s{" "}
                   <Soon className="soon--chip">

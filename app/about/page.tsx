@@ -79,16 +79,8 @@ export default function AboutPage() {
               </a>{" "}
               about what I believe, what I&rsquo;ve observed and how I think life should be, and I talk about design,
               humans and life in general on{" "}
-              <a href="https://www.instagram.com/ukheriah_" target="_blank" rel="noreferrer">
-                Instagram
-              </a>
-              ,{" "}
               <a href="https://x.com/Euchariadesigns" target="_blank" rel="noreferrer">
                 X
-              </a>{" "}
-              and{" "}
-              <a href="https://www.tiktok.com/@ukheriah" target="_blank" rel="noreferrer">
-                TikTok
               </a>
               . When I&rsquo;m not designing, I&rsquo;m reading, yapping or watching K-drama, and I speak to students
               about how to get into tech.
