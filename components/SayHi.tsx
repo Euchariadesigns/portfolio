@@ -3,7 +3,6 @@
 import { Check, Copy, EnvelopeSimple } from "@phosphor-icons/react";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
-import { play } from "@/lib/sound";
 
 /*
   "Say hi": a plain mailto link does nothing on computers without a mail app
@@ -52,7 +51,6 @@ export default function SayHi({ children, className = "", icon = true }: { child
     try {
       await navigator.clipboard.writeText(EMAIL);
       setCopied(true);
-      play("tock");
       window.setTimeout(() => setCopied(false), 1800);
     } catch {
       /* clipboard blocked: the address is shown, so it can be copied by hand */
@@ -68,7 +66,6 @@ export default function SayHi({ children, className = "", icon = true }: { child
         aria-haspopup="dialog"
         onClick={() => {
           setOpen((v) => !v);
-          play("tick");
         }}
       >
         {children}

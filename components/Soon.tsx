@@ -2,7 +2,6 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
-import { play } from "@/lib/sound";
 
 /*
   Something Eucharia is still building (Explorations, her current watch).
@@ -69,7 +68,6 @@ export default function Soon({ children, className = "", note = "I'm working on 
       onPointerEnter={(e) => {
         if (e.pointerType !== "mouse") return;
         show();
-        play("tick");
       }}
       onPointerLeave={(e) => {
         if (e.pointerType === "mouse") setOpen(false);

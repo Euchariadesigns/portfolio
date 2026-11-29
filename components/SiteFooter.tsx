@@ -2,7 +2,6 @@
 
 import { ArrowUp, Check, Copy, DribbbleLogo, GithubLogo, InstagramLogo, LinkedinLogo, TiktokLogo, XLogo } from "@phosphor-icons/react";
 import { useState } from "react";
-import { play } from "@/lib/sound";
 import LagosTime from "./LagosTime";
 import SayHi, { EMAIL } from "./SayHi";
 import { RESUME } from "./SiteNav";
@@ -30,7 +29,6 @@ export default function SiteFooter() {
     try {
       await navigator.clipboard.writeText(EMAIL);
       setCopied(true);
-      play("tock");
       window.setTimeout(() => setCopied(false), 1800);
     } catch {
       window.location.href = `mailto:${EMAIL}`;

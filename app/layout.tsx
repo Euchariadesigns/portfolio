@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Alegreya, Caveat, Cormorant_Upright, Gentium_Book_Plus, Geist, Geist_Mono, Great_Vibes, IBM_Plex_Sans, Inter, Nunito, Source_Serif_4, STIX_Two_Text } from "next/font/google";
-import Cursor from "@/components/Cursor";
 import "./globals.css";
 import "./visuals.css";
 import "./covers.css";
@@ -56,7 +55,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" data-scroll-behavior="smooth" className={`${inter.variable} ${greatVibes.variable} ${stix.variable} ${alegreya.variable} ${gentium.variable} ${geist.variable} ${geistMono.variable} ${cormorant.variable} ${nunito.variable} ${caveat.variable} ${sourceSerif.variable} ${plex.variable}`}>
       <body>
         {children}
-        <Cursor />
       </body>
     </html>
   );

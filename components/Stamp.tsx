@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { play } from "@/lib/sound";
 
 /*
   Eucharia's picture above her name, as on Bimanshu's page (and where it sat
@@ -15,10 +14,8 @@ export default function Stamp() {
       type="button"
       key={k}
       className={`av${k ? " is-tapped" : ""}`}
-      onPointerEnter={(e) => e.pointerType === "mouse" && play("tick")}
       onClick={() => {
         setK((v) => v + 1);
-        play("tick");
       }}
       aria-label="Eucharia's photo"
     >

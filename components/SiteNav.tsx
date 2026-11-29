@@ -1,7 +1,6 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import NavMenu from "./NavMenu";
-import SoundToggle from "./SoundToggle";
 
 /*
   The top navigation, shared by the home, work, explorations and about pages.
@@ -34,7 +33,6 @@ export default function SiteNav({ current, reveal = false }: { current?: "work" 
             GitHub
           </a>
         ) : null}
-        <SoundToggle />
       </div>
       <NavMenu current={current} resume={RESUME} github={GITHUB} />
     </nav>

@@ -10,7 +10,7 @@ Designed and built by me with Claude Code: Next.js (App Router), React, TypeScri
 - **Work** (`/work`): every project as a gallery of tiles, each playing the product's flow.
 - **Case studies** (`/work/<project>`): long reads with a section list that follows you as you scroll.
 - **About** (`/about`).
-- Small touches: a custom cursor that says what a click will do, soft synthesised hover sounds (no audio files), a live Lagos clock, and a soft fade between pages.
+- Small touches: a live Lagos clock and a soft fade between pages.
 
 ## Run it locally
 
@@ -31,7 +31,6 @@ npm run dev      # http://localhost:3000
 | Case study content | `lib/cases/*.json`, template in `app/work/[slug]/page.tsx` |
 | About page | `app/about/` |
 | Nav and footer | `components/SiteNav.tsx`, `components/SiteFooter.tsx` |
-| Hover sounds | `lib/sound.ts` |
 | Images and video | `public/` |
 
 ## Publish

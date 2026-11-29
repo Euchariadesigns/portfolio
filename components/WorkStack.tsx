@@ -5,7 +5,6 @@ import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { CSSProperties, KeyboardEvent, MouseEvent } from "react";
 import { projects } from "@/lib/projects";
-import { play } from "@/lib/sound";
 import ProjectIcon from "./ProjectIcon";
 import Visual from "./visuals";
 
@@ -161,13 +160,11 @@ export default function WorkStack() {
   const onHit = (i: number) => (e: MouseEvent<HTMLAnchorElement>) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey) return; // opening in a new tab
     if (openIdx === i) {
-      play("tock");
       return; // the open card: follow the link to the case study
     }
     e.preventDefault();
     const card = cards.current[i];
     hold.current = card ? { el: card, opening: true } : null;
-    play("tick");
     setOpenIdx(i);
   };
 

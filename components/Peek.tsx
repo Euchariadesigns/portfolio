@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { createPortal } from "react-dom";
-import { play } from "@/lib/sound";
 
 /*
   A highlighted word in the intro (like the chips on Bimanshu's page). Point
@@ -62,7 +61,6 @@ export default function Peek({
         onPointerEnter={(e) => {
           if (e.pointerType !== "mouse") return;
           setOn(true);
-          play("tick");
         }}
         onPointerLeave={() => setOn(false)}
         onFocus={() => setOn(true)}

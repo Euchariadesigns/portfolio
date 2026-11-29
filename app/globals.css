@@ -311,62 +311,6 @@ button {
   color: var(--ink);
 }
 
-.sound-toggle {
-  width: 32px;
-  height: 32px;
-  margin-right: -8px;
-  display: grid;
-  place-items: center;
-  border-radius: 999px;
-  color: var(--ink-2);
-  transition: background 160ms ease, color 160ms ease, transform 160ms var(--ease-out);
-}
-
-.sound-toggle:hover {
-  background: rgba(0, 0, 0, 0.045);
-  color: var(--ink);
-}
-
-.sound-toggle:active {
-  transform: scale(0.94);
-}
-
-.sound-toggle svg {
-  width: 18px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.sound-toggle .spk {
-  fill: currentColor;
-  stroke-width: 1.2;
-}
-
-.sound-toggle .wave,
-.sound-toggle .mute {
-  transition: opacity 200ms ease, transform 260ms var(--ease-out);
-  transform-origin: 12px 10px;
-}
-
-.sound-toggle .wave.off {
-  opacity: 0;
-  transform: scale(0.6);
-}
-
-.sound-toggle .mute {
-  opacity: 0;
-  transform: scale(0.6);
-}
-
-.sound-toggle .mute.show {
-  opacity: 1;
-  transform: none;
-}
-
 /* ------------------------------------------------------------------ Hero */
 
 .hero {
@@ -2213,66 +2157,6 @@ button {
   }
 }
 
-/* ---------------------------------------------------------------- Cursor */
-
-/* A small solid mark. Native first (works without JavaScript); with a mouse,
-   Cursor.tsx swaps in a drawn copy that can spin once on click. */
-html,
-body,
-a,
-button {
-  cursor: url("/cursor.svg") 9 9, auto;
-}
-
-.cursor-mark {
-  display: none;
-}
-
-@media (pointer: fine) {
-  body.has-cursor,
-  body.has-cursor * {
-    cursor: none !important;
-  }
-
-  .cursor-mark {
-    display: block;
-    position: fixed;
-    z-index: 9999;
-    top: -9px;
-    left: -9px;
-    width: 18px;
-    height: 18px;
-    pointer-events: none;
-    opacity: 0;
-    transition: opacity 160ms ease;
-  }
-
-  body.has-cursor .cursor-mark {
-    opacity: 1;
-  }
-
-  body.has-cursor .cursor-mark.gone {
-    opacity: 0;
-  }
-
-  .cursor-mark svg {
-    width: 18px;
-    height: 18px;
-    fill: #c65a3a;
-  }
-
-  .cursor-mark.spin svg {
-    animation: cursor-spin 460ms cubic-bezier(0.34, 0, 0.2, 1);
-  }
-
-}
-
-@keyframes cursor-spin {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
 /* ---------------------------------------------------------------- Footer */
 
 .footer {
@@ -2581,10 +2465,6 @@ button {
     animation: none;
   }
 
-  .cursor-mark.spin svg {
-    animation: none;
-  }
-
   html {
     scroll-behavior: auto;
   }
@@ -2625,24 +2505,6 @@ button {
   from {
     transform: translateY(10px);
   }
-}
-
-/* The cursor stays live and on top while the page changes under it. */
-.cursor-mark {
-  view-transition-name: site-cursor;
-}
-
-::view-transition-group(site-cursor) {
-  z-index: 100;
-  animation: none;
-}
-
-::view-transition-old(site-cursor) {
-  display: none;
-}
-
-::view-transition-new(site-cursor) {
-  animation: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
