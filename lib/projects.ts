@@ -36,7 +36,7 @@ export const projects: Project[] = [
     summary: "Margin helps people get back into the habit of thinking through things.",
     org: "Founder",
     year: "2026",
-    pitch: "I built an app that helps people get back in the habit of thinking things through, and almost 100 people have already tried it.",
+    pitch: "I built an app that helps people get back in the habit of thinking things through, and over 70 people have already tried it.",
     href: "/work/margin",
     surface: { color: "#F2F7FD" },
     tone: "dark",

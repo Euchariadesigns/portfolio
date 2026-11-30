@@ -3,19 +3,19 @@
  "project": "margin",
  "title": "Margin",
  "headline": "Helping people get back the habit of thinking things through, one question a day.",
- "summary": "We scroll, react and repost, but we rarely sit with a question long enough to put our own thoughts into words. Margin is a small daily practice for that: one question, a minute to think, and an answer you write by hand in a notebook. I designed and built it on my own. It went from an idea to a live product, with real people using it, in two weeks.",
+ "summary": "Margin is a free app I designed and built on my own, to find out if I could take an idea all the way to a product people actually use. Every day it asks you one question, gives you a minute to think, and has you write your answer by hand in a notebook. It went from an idea to a live product in two weeks.",
  "results": [
   {
-   "value": "97",
-   "label": "people opened Margin"
+   "value": "70+",
+   "label": "people have opened Margin"
   },
   {
-   "value": "76",
-   "label": "of them in the last week alone"
+   "value": "27",
+   "label": "put it on their Home Screen"
   },
   {
-   "value": "26",
-   "label": "finished a full day"
+   "value": "2×",
+   "label": "as many new people in week two as in week one"
   }
  ],
  "live": {
@@ -46,7 +46,7 @@
  "meta": [
   {
    "label": "Role",
-   "value": "Solo product designer and builder"
+   "value": "Self-initiated. Solo designer and builder"
   },
   {
    "label": "Timeline",
@@ -85,10 +85,41 @@
    ]
   },
   {
+   "id": "why",
+   "nav": "Why",
+   "title": "Why I built it",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "I’ve always had ideas I wanted to build, and as a product designer I’d always handed my designs over to engineers. I wanted to know if I could take one idea all the way: notice a problem, research it, design it, build it myself, and put it in front of real people."
+    },
+    {
+     "t": "p",
+     "text": "Margin is that test. It’s free, and I’m not selling it. It’s a gift to the people who use it, and practice for me as a product designer."
+    },
+    {
+     "t": "p",
+     "text": "**How I’d know it worked.** I held Margin to the same bar a product team would:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "**Reach:** how many people open it.",
+      "**Activation:** how many finish a full day: the question, the thinking and a photo of their page.",
+      "**Habit:** how many come back the next day, and the next week."
+     ]
+    }
+   ]
+  },
+  {
    "id": "context",
    "nav": "Context",
-   "title": "How I noticed the problem",
+   "title": "Who it’s for",
    "blocks": [
+    {
+     "t": "lead",
+     "text": "Margin is for anyone who’s been outsourcing their critical thinking."
+    },
     {
      "t": "p",
      "text": "For a while now, I’ve noticed that most of us, me included, are slowly losing the habit of thinking things through. You can see it in any comment section: quick reactions, borrowed opinions, very little that’s our own. It’s tempting to blame AI, and maybe that’s part of it. But I didn’t want to point fingers. I wanted to find a way to get better."
@@ -100,21 +131,14 @@
    ]
   },
   {
-   "id": "problem",
-   "nav": "Problem",
-   "title": "Defining the problem",
+   "id": "principles",
+   "nav": "Principles",
+   "title": "A strange brief: an app that gets you off your phone",
    "blocks": [
     {
      "t": "p",
-     "text": "The phone is where the distraction lives. A thinking app that keeps you on your phone would just be more of the problem. That left me with a strange brief: design an app whose whole job is to get you off it."
-    }
-   ]
-  },
-  {
-   "id": "principles",
-   "nav": "Principles",
-   "title": "From problem to principles",
-   "blocks": [
+     "text": "The phone is where the distraction lives, so a thinking app that keeps you on your phone would only add to the problem. That gave me a strange brief: design an app whose whole job is to get you off it."
+    },
     {
      "t": "p",
      "text": "Before I designed a single screen, I wrote down the rules Margin would never break:"
@@ -273,6 +297,60 @@
    ]
   },
   {
+   "id": "launch",
+   "nav": "Launch",
+   "title": "Getting it to people",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "I launched Margin the way I share most things: a post on my WhatsApp status, and a short video on TikTok that got 159 views and 48 likes. The link in my bio goes to a start page that says what Margin is and how to put it on your phone."
+    }
+   ]
+  },
+  {
+   "id": "results",
+   "nav": "Results",
+   "title": "How it did",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Margin has been live for two weeks. Here’s how it did against my three goals. Everything is counted anonymously: no names, no notes."
+    },
+    {
+     "t": "list",
+     "items": [
+      "**Reach:** over 70 people have opened Margin, and twice as many new people found it in its second week as in its first.",
+      "**Activation:** 27 people put it on their Home Screen, and 16 of them finished a full day.",
+      "**Habit:** 11 of those 27 came back on another day. This is the number I’m working on now."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Most people never made it to the Home Screen.** Margin is a website that works like an app, so getting it onto your phone takes a few steps most people have never done, and most stopped at the browser. That matters, because on iPhone the daily reminder only works once Margin is on the Home Screen. People who added it were at least twice as likely to come back."
+    },
+    {
+     "t": "p",
+     "text": "**So I taught the steps.** The start page shows how to add Margin on your kind of phone, and if you open it inside TikTok or Instagram, it tells you to open it in your browser first. Once it’s added, Margin opens full screen from its own icon, like any other app. It’s still the step where most people drop off."
+    },
+    {
+     "t": "p",
+     "text": "I believe that if Margin were a normal app download, many more people would have started using it from day one. That’s why the App Store is next."
+    },
+    {
+     "t": "p",
+     "text": "**What people said:**"
+    },
+    {
+     "t": "quote",
+     "text": "“I tested it and it reallyyyy got me thinking.”"
+    },
+    {
+     "t": "quote",
+     "text": "“Thank you for nudging us to actually think… I’ve just been freestyling.”"
+    }
+   ]
+  },
+  {
    "id": "learned",
    "nav": "Reflection",
    "title": "What I learned",
@@ -282,6 +360,7 @@
      "items": [
       "**Constraints push you to find a way.** No App Store meant rethinking what a website can do.",
       "**Design for Day 1, not Day 30.** Margin’s value builds over weeks, but people decide whether to come back after one day.",
+      "**Getting onto the phone is part of the product.** For a habit app, the install isn’t a technical step. It decides who gets the reminder, and who comes back.",
       "**Every product needs a clear “why”.** Testers didn’t skip the intro because they didn’t care. They skipped it because nobody reads intros. The purpose has to live where people already are.",
       "**Building changes how you design.** Owning the whole product, from Figma to the live site, made me think about edge cases I used to leave to engineers."
      ]
@@ -295,7 +374,11 @@
    "blocks": [
     {
      "t": "p",
-     "text": "A “look back” moment around Day 30, to keep the promise the app makes on Day 1. After that, the iPhone and Android apps."
+     "text": "A “look back” moment around Day 30, to keep the promise the app makes on Day 1. Then the iPhone and Android apps, so getting Margin is as easy as any other download."
+    },
+    {
+     "t": "p",
+     "text": "I’m also starting a short Q&A with the people using Margin, to learn what they’d want next, and whether they’d pay for it."
     },
     {
      "t": "quote",
