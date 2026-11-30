@@ -77,12 +77,7 @@ export default function AboutPage() {
               <a href="https://substack.com/@ukheriah" target="_blank" rel="noreferrer">
                 Substack
               </a>{" "}
-              about what I believe, what I&rsquo;ve observed and how I think life should be, and I talk about design,
-              humans and life in general on{" "}
-              <a href="https://x.com/Euchariadesigns" target="_blank" rel="noreferrer">
-                X
-              </a>
-              . When I&rsquo;m not designing, I&rsquo;m reading, yapping or watching K-drama, and I speak to students
+              about what I believe, what I&rsquo;ve observed and how I think life should be. When I&rsquo;m not designing, I&rsquo;m reading, yapping or watching K-drama, and I speak to students
               about how to get into tech.
             </p>
           </div>

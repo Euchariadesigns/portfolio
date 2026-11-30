@@ -63,12 +63,7 @@ export default function Home() {
                     Substack
                     <SubstackMark />
                   </a>{" "}
-                  about what I believe, what I&rsquo;ve observed and how I think life should be, and I talk about design,
-                  humans and life in general on{" "}
-                  <a className="hl" href="https://x.com/Euchariadesigns" target="_blank" rel="noreferrer">
-                    X
-                  </a>
-                  . When I&rsquo;m not designing, I&rsquo;m reading, yapping or watching K-drama. Here&rsquo;s{" "}
+                  about what I believe, what I&rsquo;ve observed and how I think life should be. When I&rsquo;m not designing, I&rsquo;m reading, yapping or watching K-drama. Here&rsquo;s{" "}
                   <Soon className="soon--chip">
                     what I&rsquo;m reading
                   </Soon>{" "}
