@@ -1980,8 +1980,10 @@ button {
 /* A sign-off: thanks, her name in the script of the nav mark, where to find
    her, and the time in Lagos. */
 /* A clear pause after Selected work before the sign-off (120px from the
-   last card; 88px on phones). */
+   last card; 88px on phones). The same 720px block on every page, as wide
+   as it is on the home page, line and all. */
 .sf {
+  max-width: 720px;
   margin-top: 112px;
   padding: 48px 0 32px;
   font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -1991,9 +1993,12 @@ button {
   color: #545454;
 }
 
+/* The same layout on every page: the sign-off as wide as on the home page
+   (328px), and the links right after it. */
 .sf-main {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 328px) auto;
+  justify-content: start;
   gap: 40px 64px;
   align-items: start;
 }
@@ -2119,6 +2124,7 @@ button {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  max-width: 720px;
   gap: 8px 24px;
   margin-top: 48px;
   padding-top: 18px;
