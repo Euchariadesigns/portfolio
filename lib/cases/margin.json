@@ -326,6 +326,22 @@
     },
     {
      "t": "p",
+     "text": "**What people said.** Two of the messages I got after people tried it:"
+    },
+    {
+     "t": "media",
+     "items": [
+      {
+       "kind": "image",
+       "src": "/case/margin/feedback.webp",
+       "w": 328,
+       "h": 200,
+       "caption": "A reply to my WhatsApp status, and a direct message. Names hidden."
+      }
+     ]
+    },
+    {
+     "t": "p",
      "text": "**Most people never made it to the Home Screen.** Margin is a website that works like an app, so getting it onto your phone takes a few steps most people have never done, and most stopped at the browser. That matters, because on iPhone the daily reminder only works once Margin is on the Home Screen. People who added it were at least twice as likely to come back."
     },
     {
@@ -335,18 +351,6 @@
     {
      "t": "p",
      "text": "I believe that if Margin were a normal app download, many more people would have started using it from day one. That’s why the App Store is next."
-    },
-    {
-     "t": "p",
-     "text": "**What people said:**"
-    },
-    {
-     "t": "quote",
-     "text": "“I tested it and it reallyyyy got me thinking.”"
-    },
-    {
-     "t": "quote",
-     "text": "“Thank you for nudging us to actually think… I’ve just been freestyling.”"
     }
    ]
   },
