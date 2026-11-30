@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUp, Check, Copy, DribbbleLogo, GithubLogo, LinkedinLogo, XLogo } from "@phosphor-icons/react";
+import { ArrowUp, Check, Copy, DribbbleLogo, GithubLogo, LinkedinLogo } from "@phosphor-icons/react";
 import { useState } from "react";
 import LagosTime from "./LagosTime";
 import SayHi, { EMAIL } from "./SayHi";
@@ -14,7 +14,6 @@ import SubstackMark from "./SubstackMark";
 
 const ELSEWHERE = [
   { label: "Substack", href: "https://substack.com/@ukheriah", icon: <SubstackMark className="sf-sub" /> },
-  { label: "X", href: "https://x.com/Euchariadesigns", icon: <XLogo aria-hidden="true" /> },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/eucharia-odili-730248210/", icon: <LinkedinLogo aria-hidden="true" /> },
   { label: "Dribbble", href: "https://dribbble.com/Eucharia_Odili", icon: <DribbbleLogo aria-hidden="true" /> },
   { label: "GitHub", href: "https://github.com/Euchariadesigns", icon: <GithubLogo aria-hidden="true" /> },

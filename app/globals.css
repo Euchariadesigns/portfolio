@@ -1979,8 +1979,10 @@ button {
 
 /* A sign-off: thanks, her name in the script of the nav mark, where to find
    her, and the time in Lagos. */
+/* A clear pause after Selected work before the sign-off (120px from the
+   last card; 88px on phones). */
 .sf {
-  margin-top: 24px;
+  margin-top: 112px;
   padding: 48px 0 32px;
   border-top: 1px solid rgba(0, 0, 0, 0.07);
   font-size: 13.5px;
@@ -2592,5 +2594,11 @@ button {
     left: auto;
     width: auto;
     transform: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .sf {
+    margin-top: 80px;
   }
 }
