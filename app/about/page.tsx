@@ -117,8 +117,8 @@ export default function AboutPage() {
           </section>
         </main>
 
-        <SiteFooter />
       </div>
+      <SiteFooter />
     </PageFade>
   );
 }

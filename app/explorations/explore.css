@@ -2,7 +2,7 @@
    opens bigger with an "about" beside it. */
 
 .xp-main {
-  padding: 64px 0 40px;
+  padding: 64px 0 8px; /* the footer's margin does the rest */
   font-family: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -33,7 +33,8 @@
   grid-auto-rows: 1px;
   grid-auto-flow: dense;
   column-gap: 16px;
-  margin: 36px 0 0;
+  /* each window's rows include the 16px gap below it; the last one's isn't needed */
+  margin: 36px 0 -16px;
   padding: 0;
   list-style: none;
 }

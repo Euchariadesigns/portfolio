@@ -16,7 +16,7 @@
 }
 
 .ab-main {
-  padding: 64px 0 80px;
+  padding: 64px 0 8px; /* the footer's margin does the rest */
 }
 
 .ab-title {
@@ -150,7 +150,7 @@
   }
 
   .ab-main {
-    padding: 32px 0 64px;
+    padding: 32px 0 8px;
   }
 
   .ab-title {

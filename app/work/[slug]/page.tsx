@@ -329,9 +329,9 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
               </Link>
             ) : null}
           </footer>
-          <SiteFooter />
         </main>
       </div>
+      <SiteFooter />
     </PageFade>
   );
 }

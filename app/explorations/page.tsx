@@ -32,8 +32,8 @@ export default function ExplorationsPage() {
           <Explorations items={explorations} />
         </main>
 
-        <SiteFooter />
       </div>
+      <SiteFooter />
     </PageFade>
   );
 }

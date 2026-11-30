@@ -10,7 +10,7 @@
 }
 
 .wk2-main {
-  padding: 72px 0 40px;
+  padding: 72px 0 8px; /* the footer's margin does the rest */
   font-family: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
 }
 

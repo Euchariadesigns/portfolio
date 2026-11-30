@@ -93,8 +93,8 @@ export default function WorkPage() {
           </ul>
         </main>
 
-        <SiteFooter />
       </div>
+      <SiteFooter />
     </PageFade>
   );
 }

@@ -37,67 +37,71 @@ export default function SiteFooter() {
     window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
   };
 
+  // Its own column, the home page's (.page), so it sits in the middle of the
+  // window at the same width on every page, whatever the page around it.
   return (
-    <footer className="sf">
-      <div className="sf-main">
-        <div className="sf-sign">
-          <p className="sf-thanks">Thanks for stopping by.</p>
-          <p className="sf-name" aria-label="Eucharia">
-            Eucharia
-            <span className="sf-dot" aria-hidden="true" />
-          </p>
-          <p className="sf-open">
-            <span className="hero-dot" aria-hidden="true" />
-            Open to product design roles
-          </p>
-        </div>
-
-        <div className="sf-cols">
-          <div>
-            <h2>Elsewhere</h2>
-            <ul>
-              {ELSEWHERE.map((l) => (
-                <li key={l.label}>
-                  <a href={l.href} target="_blank" rel="noreferrer">
-                    {l.icon}
-                    {l.label}
+    <div className="page sf-page">
+      <footer className="sf">
+        <div className="sf-main">
+          <div className="sf-sign">
+            <p className="sf-thanks">Thanks for stopping by.</p>
+            <p className="sf-name" aria-label="Eucharia">
+              Eucharia
+              <span className="sf-dot" aria-hidden="true" />
+            </p>
+            <p className="sf-open">
+              <span className="hero-dot" aria-hidden="true" />
+              Open to product design roles
+            </p>
+          </div>
+  
+          <div className="sf-cols">
+            <div>
+              <h2>Elsewhere</h2>
+              <ul>
+                {ELSEWHERE.map((l) => (
+                  <li key={l.label}>
+                    <a href={l.href} target="_blank" rel="noreferrer">
+                      {l.icon}
+                      {l.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h2>Say hi</h2>
+              <ul>
+                <li>
+                  <SayHi className="sf-mail" icon={false}>
+                    {EMAIL}
+                  </SayHi>
+                  <button type="button" className={`sf-copy${copied ? " is-done" : ""}`} onClick={copy} aria-label="Copy email address">
+                    {copied ? <Check aria-hidden="true" /> : <Copy aria-hidden="true" />}
+                    <span className="sf-copied" role="status">
+                      {copied ? "Copied" : ""}
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <a href={RESUME} target="_blank" rel="noreferrer">
+                    Resume
                   </a>
                 </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h2>Say hi</h2>
-            <ul>
-              <li>
-                <SayHi className="sf-mail" icon={false}>
-                  {EMAIL}
-                </SayHi>
-                <button type="button" className={`sf-copy${copied ? " is-done" : ""}`} onClick={copy} aria-label="Copy email address">
-                  {copied ? <Check aria-hidden="true" /> : <Copy aria-hidden="true" />}
-                  <span className="sf-copied" role="status">
-                    {copied ? "Copied" : ""}
-                  </span>
-                </button>
-              </li>
-              <li>
-                <a href={RESUME} target="_blank" rel="noreferrer">
-                  Resume
-                </a>
-              </li>
-            </ul>
+              </ul>
+            </div>
           </div>
         </div>
-      </div>
-
-      <div className="sf-bar">
-        <span>© 2026 Eucharia Odili. Designed and built by me.</span>
-        <LagosTime />
-        <button type="button" className="sf-top" onClick={top}>
-          Back to top
-          <ArrowUp aria-hidden="true" />
-        </button>
-      </div>
-    </footer>
+  
+        <div className="sf-bar">
+          <span>© 2026 Eucharia Odili. Designed and built by me.</span>
+          <LagosTime />
+          <button type="button" className="sf-top" onClick={top}>
+            Back to top
+            <ArrowUp aria-hidden="true" />
+          </button>
+        </div>
+      </footer>
+    </div>
   );
 }
