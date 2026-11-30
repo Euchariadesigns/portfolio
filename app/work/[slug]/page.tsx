@@ -4,6 +4,7 @@ import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import { notFound } from "next/navigation";
 import CaseNav from "@/components/case/CaseNav";
 import CaseVideo from "@/components/case/CaseVideo";
+import GroupFlow from "@/components/case/GroupFlow";
 import MarginFlow from "@/components/case/MarginFlow";
 import { CoverInView } from "@/components/covers/Cover";
 import Rich from "@/components/case/Rich";
@@ -146,6 +147,15 @@ function BlockView({ b }: { b: Block }) {
                 <MarginFlow flow={f.flow} label={f.label} />
               </div>
             ))}
+          </div>
+          {b.caption ? <figcaption>{b.caption}</figcaption> : null}
+        </figure>
+      );
+    case "screens":
+      return (
+        <figure className="cs-fig cs-media">
+          <div className="cs-panel cs-panel--flow">
+            <GroupFlow flow={b.flow} label={b.label} />
           </div>
           {b.caption ? <figcaption>{b.caption}</figcaption> : null}
         </figure>

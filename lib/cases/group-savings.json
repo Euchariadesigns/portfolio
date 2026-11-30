@@ -85,16 +85,10 @@
      "text": "But when I walked through this idea with our engineers, they pushed back. According to them, personal and group goals would have to be structured differently in the system, and forcing them into the same framework would create chaos."
     },
     {
-     "t": "media",
-     "items": [
-      {
-       "src": "/case/group-savings/v1.webp",
-       "w": 1288,
-       "h": 1188,
-       "kind": "image"
-      }
-     ],
-     "wide": true
+     "t": "screens",
+     "flow": "gs-invite",
+     "label": "A personal goal, Rent a new home, filling to 100%, then a banner rising: Invite your members, and Invite is tapped",
+     "caption": "First attempt: invite people into a personal goal"
     }
    ]
   },
@@ -112,16 +106,10 @@
      "text": "This felt cleaner, but something still bothered me..."
     },
     {
-     "t": "media",
-     "items": [
-      {
-       "src": "/case/group-savings/v2.webp",
-       "w": 2000,
-       "h": 996,
-       "kind": "image"
-      }
-     ],
-     "wide": true
+     "t": "screens",
+     "flow": "gs-setup",
+     "label": "Goals savings: Create a goal under Group savings, the Group savings intro, Agree and continue, the group named The Odili’s, Create group, then Invite members",
+     "caption": "Groups first: create the group, name it, then invite"
     }
    ]
   },
@@ -143,21 +131,10 @@
      "text": "To make it feel like real-time group savings, we built in validators. While only the group admin could withdraw funds when a goal reached its target, withdrawals had to be approved by selected validators, and all members would be notified. That way, no single person had unchecked control — a direct answer to the trust issues in traditional tontines."
     },
     {
-     "t": "media",
-     "items": [
-      {
-       "src": "/case/group-savings/v3a.webp",
-       "w": 1236,
-       "h": 1248,
-       "kind": "image"
-      },
-      {
-       "src": "/case/group-savings/v3b.webp",
-       "w": 1236,
-       "h": 1248,
-       "kind": "image"
-      }
-     ]
+     "t": "screens",
+     "flow": "gs-together",
+     "label": "An invite to join a group savings rising over the home, Join group, the list of groups, The Emeralds, its 2 goals, and both goals filling to 48%",
+     "caption": "One group, many goals: join, open the group, see its goals"
     }
    ]
   },

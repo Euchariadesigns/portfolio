@@ -1,0 +1,311 @@
+/* Group Goal Savings, playing by itself (GroupFlow.tsx).
+
+   The phone flows: inside .gsf-screen everything is in iPhone points, as on
+   her 375 x 812 screens, and the screen is zoomed down to the phone's size.
+   The frame, island and tap dot are the shared ones (visuals.css: .gf-*).
+
+   The close-up (.gsd): her image as it was, with the bar, the percentage
+   and the banner moving on top, placed in percent of the image. */
+
+.gsf {
+  --pw: 280px;
+  --s: calc(266 / 375);
+  display: grid;
+  place-items: center;
+  width: 100%;
+}
+
+.gsf-phone {
+  width: var(--pw);
+}
+
+.gsf-screen {
+  --push: cubic-bezier(0.32, 0.72, 0, 1);
+  position: relative;
+  width: 375px;
+  height: 812px;
+  zoom: var(--s);
+  border-radius: 44px;
+  overflow: hidden;
+  background: #fff;
+  font-family: -apple-system, "SF Pro Text", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.gsf-world {
+  position: absolute;
+  inset: 0;
+  transition: opacity 480ms ease;
+}
+
+.gsf-screen.is-fading .gsf-world,
+.gsf-screen.is-fading .gf-tap {
+  opacity: 0;
+}
+
+.gsf-screen.is-still,
+.gsf-screen.is-still * {
+  transition: none !important;
+}
+
+.gsf-abs {
+  position: absolute;
+}
+
+/* ------------------------------------------------------------- Screens */
+
+.gsf-scr {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #fff;
+  transition:
+    transform 560ms var(--push),
+    filter 560ms var(--push);
+}
+
+/* Pushed screens come in from the right with a soft edge; the one they
+   cover slides a little left and dims, as on iOS. */
+.gsf-scr[data-enter="push"] {
+  box-shadow: -12px 0 32px rgba(0, 0, 0, 0.08);
+}
+
+.gsf-scr[data-pos="left"] {
+  transform: translateX(-28%);
+  filter: brightness(0.94);
+}
+
+.gsf-scr[data-pos="behind"] {
+  filter: brightness(0.9);
+}
+
+/* Waiting to come in: off the screen, and hidden so no shadow peeks in. */
+.gsf-scr[data-pos="right"],
+.gsf-scr[data-pos="below"] {
+  visibility: hidden;
+  transition:
+    transform 560ms var(--push),
+    visibility 0s 560ms;
+}
+
+.gsf-scr[data-pos="right"] {
+  transform: translateX(100%);
+}
+
+.gsf-scr[data-pos="below"] {
+  transform: translateY(100%);
+}
+
+.gsf-img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 375px;
+  height: 812px;
+  user-select: none;
+}
+
+/* Create a group: the name as it's typed, with a caret. */
+.gsf-type {
+  display: flex;
+  align-items: center;
+  height: 22px;
+  transform: translateY(-50%);
+  font-size: 15px;
+  letter-spacing: -0.1px;
+  color: #0f1b22;
+  white-space: pre;
+}
+
+.gsf-caret {
+  width: 2px;
+  height: 19px;
+  margin-left: 1px;
+  border-radius: 1px;
+  background: #7b5cf5;
+  opacity: 0;
+}
+
+.gsf-caret.is-on {
+  animation: gsf-blink 1s steps(1) infinite;
+}
+
+@keyframes gsf-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* The invite sheet rising over the home. */
+.gsf-sheet {
+  z-index: 2;
+  transform: translateY(102%);
+  transition: transform 640ms var(--push);
+}
+
+.gsf-sheet.is-up {
+  transform: none;
+}
+
+/* A goal's progress bar, drawn over hers: a white patch, her grey track,
+   and the colour filling to what's been saved, with its small white dot. */
+.gsf-bar {
+  background: #fff;
+}
+
+.gsf-bar::before,
+.gsf-bar i {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 1px;
+  height: 8px;
+  border-radius: 4px;
+}
+
+.gsf-bar::before {
+  right: 1px;
+  background: #f2f4f5;
+}
+
+.gsf-bar i {
+  width: calc((100% - 2px) * var(--f));
+  min-width: 8px;
+  background: var(--c);
+  transition: width 1200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gsf-bar i::after {
+  content: "";
+  position: absolute;
+  top: 1.5px;
+  right: 1.5px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+/* ------------------------------------------------------------- Close-up */
+
+.gsd-wrap {
+  display: grid;
+  place-items: center;
+  width: 100%;
+}
+
+.gsd {
+  position: relative;
+  width: min(100%, 560px);
+  aspect-ratio: 1288 / 1172;
+  container-type: inline-size;
+}
+
+.gsd-world {
+  position: absolute;
+  inset: 0;
+  transition: opacity 480ms ease;
+}
+
+.gsd.is-fading .gsd-world,
+.gsd.is-fading .gf-tap {
+  opacity: 0;
+}
+
+.gsd.is-still,
+.gsd.is-still * {
+  transition: none !important;
+}
+
+.gsd-goal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  user-select: none;
+}
+
+/* Her bar: 297-959 x 658-679 on the image. */
+.gsd-bar {
+  position: absolute;
+  left: calc(295 / 1288 * 100%);
+  top: calc(655 / 1172 * 100%);
+  width: calc(668 / 1288 * 100%);
+  height: calc(28 / 1172 * 100%);
+  background: #fff;
+}
+
+.gsd-bar::before,
+.gsd-bar i {
+  content: "";
+  position: absolute;
+  top: calc(3 / 28 * 100%);
+  left: calc(2 / 668 * 100%);
+  height: calc(22 / 28 * 100%);
+  border-radius: 999px;
+}
+
+.gsd-bar::before {
+  right: calc(4 / 668 * 100%);
+  background: #ebe6f5;
+}
+
+.gsd-bar i {
+  width: calc(662 / 668 * 100% * var(--p));
+  min-width: calc(22 / 668 * 100%);
+  background: #490ba9;
+  transition: width 90ms linear;
+}
+
+.gsd-bar i::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: calc(6 / 1288 * 100cqw);
+  width: calc(10 / 1288 * 100cqw);
+  height: calc(10 / 1288 * 100cqw);
+  margin-top: calc(-5 / 1288 * 100cqw);
+  border-radius: 50%;
+  background: #f2eafd;
+}
+
+/* Her "100%" pill, counting up: the text area, 896-996 x 812-852. */
+.gsd-pct {
+  position: absolute;
+  left: calc(896 / 1288 * 100%);
+  top: calc(812 / 1172 * 100%);
+  width: calc(100 / 1288 * 100%);
+  height: calc(40 / 1172 * 100%);
+  display: grid;
+  place-items: center;
+  background: #eafff6;
+  color: #03b06c;
+  font: 500 calc(32 / 1288 * 100cqw) / 1 -apple-system, "SF Pro Text", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.gsd-banner {
+  position: absolute;
+  left: calc(24 / 1288 * 100%);
+  top: calc(913 / 1172 * 100%);
+  width: calc(1240 / 1288 * 100%);
+  height: auto;
+  opacity: 0;
+  transform: translateY(34%);
+  filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.1));
+  transition:
+    transform 720ms cubic-bezier(0.32, 0.72, 0, 1),
+    opacity 420ms ease;
+  user-select: none;
+}
+
+.gsd-banner.is-up {
+  opacity: 1;
+  transform: none;
+}

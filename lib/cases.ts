@@ -5,6 +5,7 @@ import groupSavings from "./cases/group-savings.json";
 import margin from "./cases/margin.json";
 import savingsBox from "./cases/savings-box.json";
 import type { ProjectId } from "./projects";
+import type { GroupFlowId } from "@/components/case/GroupFlow";
 
 /*
   Case studies, ported from the Framer portfolio with their original words.
@@ -41,7 +42,9 @@ export type Block =
   /** Margin playing by itself in a phone (components/case/MarginFlow.tsx). */
   | { t: "flow"; flow: FlowId; label: string; caption?: string }
   /** Two of them side by side, each with a small tag (e.g. Before, After). */
-  | { t: "flows"; items: { flow: FlowId; tag: string; label: string }[]; caption?: string };
+  | { t: "flows"; items: { flow: FlowId; tag: string; label: string }[]; caption?: string }
+  /** Her screens from the other case studies, playing (components/case/GroupFlow.tsx). */
+  | { t: "screens"; flow: GroupFlowId; label: string; caption?: string };
 
 type FlowId = "loop" | "principles" | "camera" | "gap" | "home" | "before" | "after";
 
