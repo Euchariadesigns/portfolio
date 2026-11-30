@@ -40,9 +40,6 @@ export default function ExplorationsPage() {
             <a href="https://www.linkedin.com/in/eucharia-odili-730248210/" target="_blank" rel="noreferrer">
               LinkedIn
             </a>
-            <a href="https://x.com/Euchariadesigns" target="_blank" rel="noreferrer">
-              X
-            </a>
           </span>
         </footer>
       </div>
