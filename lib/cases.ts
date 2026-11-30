@@ -5,7 +5,7 @@ import groupSavings from "./cases/group-savings.json";
 import margin from "./cases/margin.json";
 import savingsBox from "./cases/savings-box.json";
 import type { ProjectId } from "./projects";
-import type { GroupFlowId } from "@/components/case/GroupFlow";
+import type { ScreenFlowId } from "@/components/case/ScreenFlow";
 
 /*
   Case studies, ported from the Framer portfolio with their original words.
@@ -14,9 +14,11 @@ import type { GroupFlowId } from "@/components/case/GroupFlow";
 */
 
 export type Media = {
-  /** "cover": the project's animated phone from the work page (see `cover`). */
-  kind: "image" | "video" | "cover";
+  /** "cover": the project's animated phone from the work page (see `cover`).
+      "screens": one of her screen recordings (see `flow`). */
+  kind: "image" | "video" | "cover" | "screens";
   cover?: ProjectId;
+  flow?: ScreenFlowId;
   src: string;
   poster?: string;
   w: number;
@@ -43,8 +45,16 @@ export type Block =
   | { t: "flow"; flow: FlowId; label: string; caption?: string }
   /** Two of them side by side, each with a small tag (e.g. Before, After). */
   | { t: "flows"; items: { flow: FlowId; tag: string; label: string }[]; caption?: string }
-  /** Her screens from the other case studies, playing (components/case/GroupFlow.tsx). */
-  | { t: "screens"; flow: GroupFlowId; label: string; caption?: string };
+  /** Her screens from the other case studies, playing (components/case/ScreenFlow.tsx):
+      one in a panel, or `items` side by side; `plain` ones bring their own background. */
+  | {
+      t: "screens";
+      flow?: ScreenFlowId;
+      label?: string;
+      caption?: string;
+      items?: { flow: ScreenFlowId; label: string; caption?: string }[];
+      plain?: boolean;
+    };
 
 type FlowId = "loop" | "principles" | "camera" | "gap" | "home" | "before" | "after";
 

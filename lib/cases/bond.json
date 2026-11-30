@@ -33,7 +33,9 @@
   "src": "/case/bond/hero.webp",
   "w": 1362,
   "h": 736,
-  "kind": "image"
+  "kind": "screens",
+  "flow": "bond-cards",
+  "caption": "Government bonds from Gabon, Tchad and Cameroun, with their interest rates"
  },
  "next": "margin",
  "slug": "bond",
@@ -119,16 +121,10 @@
      "big": false
     },
     {
-     "t": "media",
-     "items": [
-      {
-       "src": "/case/bond/flows.webp",
-       "w": 2000,
-       "h": 996,
-       "kind": "image"
-      }
-     ],
-     "wide": true
+     "t": "screens",
+     "flow": "bond-flow",
+     "label": "Investing in government bonds, Got it, the list of bonds, OTA Cameroun, Accept and continue, then your investment growing to its maturity date",
+     "caption": "Choosing a bond, reading what it is, and watching it grow"
     }
    ]
   },

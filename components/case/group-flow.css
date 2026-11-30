@@ -199,10 +199,10 @@
   width: 100%;
 }
 
+/* Its width and shape come from the image (flow-engine.tsx, CloseUp). */
 .gsd {
   position: relative;
-  width: min(100%, 560px);
-  aspect-ratio: 1288 / 1172;
+  overflow: hidden;
   container-type: inline-size;
 }
 

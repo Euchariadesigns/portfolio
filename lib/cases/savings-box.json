@@ -33,7 +33,9 @@
   "src": "/case/savings-box/hero.webp",
   "w": 798,
   "h": 1140,
-  "kind": "image"
+  "kind": "screens",
+  "flow": "box-intro",
+  "caption": "Savings box: coins dropping into the box"
  },
  "next": "bond",
  "slug": "savings-box",
@@ -93,16 +95,10 @@
      "text": "This little bit of friction encouraged people to think twice before dipping into their savings, while still keeping funds available when they really needed them."
     },
     {
-     "t": "media",
-     "items": [
-      {
-       "src": "/case/savings-box/flows.webp",
-       "w": 1838,
-       "h": 1248,
-       "kind": "image"
-      }
-     ],
-     "wide": true
+     "t": "screens",
+     "flow": "box-flow",
+     "label": "Savings box: View the cash bonus, back, then Withdraw: Want to use your free withdrawal?, and Yes, proceed",
+     "caption": "The cash bonus, and the free withdrawal with its rules upfront"
     }
    ]
   },

@@ -4,7 +4,7 @@ import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import { notFound } from "next/navigation";
 import CaseNav from "@/components/case/CaseNav";
 import CaseVideo from "@/components/case/CaseVideo";
-import GroupFlow from "@/components/case/GroupFlow";
+import ScreenFlow from "@/components/case/ScreenFlow";
 import MarginFlow from "@/components/case/MarginFlow";
 import { CoverInView } from "@/components/covers/Cover";
 import Rich from "@/components/case/Rich";
@@ -152,14 +152,31 @@ function BlockView({ b }: { b: Block }) {
         </figure>
       );
     case "screens":
-      return (
+      if (b.items)
+        return (
+          <div className="cs-media cs-media--pair">
+            {b.items.map((f) => (
+              <figure key={f.flow} className={`cs-fig${b.plain ? " cs-fig--plain" : ""}`}>
+                {b.plain ? (
+                  <ScreenFlow flow={f.flow} label={f.label} />
+                ) : (
+                  <div className="cs-panel cs-panel--flow">
+                    <ScreenFlow flow={f.flow} label={f.label} />
+                  </div>
+                )}
+                {f.caption ? <figcaption>{f.caption}</figcaption> : null}
+              </figure>
+            ))}
+          </div>
+        );
+      return b.flow ? (
         <figure className="cs-fig cs-media">
           <div className="cs-panel cs-panel--flow">
-            <GroupFlow flow={b.flow} label={b.label} />
+            <ScreenFlow flow={b.flow} label={b.label ?? ""} />
           </div>
           {b.caption ? <figcaption>{b.caption}</figcaption> : null}
         </figure>
-      );
+      ) : null;
     case "media": {
       if (b.todo) return null; // waiting for the picture
       // Side by side visuals of different shapes: match the tallest.
@@ -271,6 +288,8 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
                   <div className="cs-cover">
                     <CoverInView id={c.hero.cover} />
                   </div>
+                ) : c.hero.kind === "screens" && c.hero.flow ? (
+                  <ScreenFlow flow={c.hero.flow} label={c.hero.caption ?? c.title} hero />
                 ) : c.hero.kind === "video" ? (
                   <CaseVideo src={c.hero.src} poster={c.hero.poster} w={c.hero.w} h={c.hero.h} label={c.title} />
                 ) : (

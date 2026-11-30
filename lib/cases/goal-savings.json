@@ -45,7 +45,9 @@
   "src": "/case/goal-savings/hero-phone.webp",
   "w": 1201,
   "h": 2488,
-  "kind": "image"
+  "kind": "screens",
+  "flow": "gl-hero",
+  "caption": "Goal details: Rent a new home, the bar filling to 13%, then Save"
  },
  "next": "crime-doc",
  "slug": "goal-savings",
@@ -150,22 +152,17 @@
      "text": "The second visual is the ‘Break Goal’ flow, where users can end their goal before the target date, though this comes with a break fee."
     },
     {
-     "t": "media",
+     "t": "screens",
+     "plain": true,
      "items": [
       {
-       "src": "/case/goal-savings/edit.webp",
-       "w": 1216,
-       "h": 1000,
-       "kind": "image",
-       "plain": true,
+       "flow": "gl-edit",
+       "label": "Edit goal details rising, the goal title typed as For school, then Change",
        "caption": "Edit a goal"
       },
       {
-       "src": "/case/goal-savings/break.webp",
-       "w": 1216,
-       "h": 1000,
-       "kind": "image",
-       "plain": true,
+       "flow": "gl-break",
+       "label": "Are you giving up now? rising, the worried face, You'll lose 2500 XAF, then No, cancel",
        "caption": "Break a goal"
       }
      ]
@@ -272,17 +269,10 @@
      "text": "The result? Goal Savings quickly became the most-used product out of all our releases. It gave users clarity, control, and confidence in their money and that’s exactly what savings should do."
     },
     {
-     "t": "media",
-     "items": [
-      {
-       "src": "/case/goal-savings/flex.webp",
-       "w": 2000,
-       "h": 860,
-       "kind": "image",
-       "caption": "Increase the amount, or extend the date"
-      }
-     ],
-     "wide": true
+     "t": "screens",
+     "flow": "gl-flex",
+     "label": "The goal filling to 100%, Woohoo! You've hit the target amount, Increase amount, then Extend date: the date wheel turned to March 27, 2025 and Confirm",
+     "caption": "Increase the amount, or extend the date"
     }
    ]
   },
