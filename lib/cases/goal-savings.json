@@ -3,6 +3,30 @@
  "title": "Ejara Goal Savings",
  "headline": "Making savings simple for Africans who just want to set money aside without confusion.",
  "summary": "Ejara's users wanted to save, but the old savings product looked and felt like an investment. I designed Goal Savings to feel familiar and easy to trust, through user research, beta testing and iterative UX improvements. It reached an 80% user completion rate and became Ejara's most-used feature.",
+ "glance": [
+  {
+   "label": "The problem",
+   "value": "Ejara’s users wanted to save, but the savings product looked and felt like an investment. For something as sensitive as money, that confusion was dangerous."
+  },
+  {
+   "label": "What I did",
+   "value": "I studied the savings apps people already trusted and designed the flows to create a goal, add money, edit it and break it. In beta testing, 80% of users misread “Goal Amount”, so I rewrote the label and redesigned the savings home."
+  },
+  {
+   "label": "The outcome",
+   "value": "About 80% of users reached their goal amount or date, and Goal Savings became the most-used product across Ejara’s releases."
+  }
+ ],
+ "results": [
+  {
+   "value": "80%",
+   "label": "of users reached their goal amount or date"
+  },
+  {
+   "value": "#1",
+   "label": "most-used product across Ejara’s releases"
+  }
+ ],
  "skills": [
   "User Research",
   "Competitive Analysis",

@@ -3,6 +3,20 @@
  "title": "Ejara Group Goal Savings",
  "headline": "Making saving together safe, transparent, and stress free.",
  "summary": "People wanted to save together, the way they already do in tontines, but without the risks. I designed Group Goal Savings: one group, many goals, with trusted validators who approve withdrawals so no single person has unchecked control.",
+ "glance": [
+  {
+   "label": "The problem",
+   "value": "People wanted to save with family and friends, the way many already do in tontines. But tontines are risky: admins run off with the money, nobody can see who paid, and contributions turn into disputes."
+  },
+  {
+   "label": "What I did",
+   "value": "I worked through three versions with our engineers, from adding people to a personal goal, to groups first, to one group with many goals. Trusted members, called validators, approve every withdrawal, so no one person controls the money."
+  },
+  {
+   "label": "The outcome",
+   "value": "I left Ejara before I could see how it did in the market, so I don’t have numbers. The team was excited about it, especially for communities where tontines are as social as they are financial."
+  }
+ ],
  "skills": [
   "User Research",
   "Product Strategy",

@@ -211,10 +211,21 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
               <span>{c.title}</span>
             </p>
             <h1>{c.headline}</h1>
-            <p className="cs-summary">{c.summary}</p>
+            {c.glance ? (
+              <dl className="cs-glance">
+                {c.glance.map((g) => (
+                  <div key={g.label}>
+                    <dt>{g.label}</dt>
+                    <dd>{g.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            ) : (
+              <p className="cs-summary">{c.summary}</p>
+            )}
             {c.results ? (
               <div className="cs-results">
-                <dl>
+                <dl style={{ "--n": c.results.length } as CSSProperties}>
                   {c.results.map((r) => (
                     <div key={r.label}>
                       <dt>{r.value}</dt>

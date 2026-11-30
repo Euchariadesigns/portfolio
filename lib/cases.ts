@@ -54,6 +54,9 @@ export type CaseStudy = {
   headline: string;
   /** A short paragraph under the headline: what it is, and what she did. */
   summary: string;
+  /** At a glance, in place of the summary on the page: the problem, what she
+      did and what came of it, one short line each, for a recruiter's skim. */
+  glance?: { label: string; value: string }[];
   skills: string[];
   /** The container behind the visuals, from the previous portfolio. The
       texture is an image path, or a CSS gradient. */

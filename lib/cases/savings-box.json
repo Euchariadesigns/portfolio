@@ -3,6 +3,20 @@
  "title": "Ejara Savings Box",
  "headline": "Savings for rainy days.",
  "summary": "Life doesn't always fit a target and a date. Savings Box is a safe place to set money aside and reach it when needed, with one free withdrawal a quarter and rules explained upfront, so a small fee never feels unfair.",
+ "glance": [
+  {
+   "label": "The problem",
+   "value": "Goal Savings needed a target and a date, but life doesn’t always fit a calendar. People needed a safe place for emergency money that they could still reach quickly."
+  },
+  {
+   "label": "What I did",
+   "value": "We made Savings Box the opposite of Goal Savings: no targets, no deadlines. One free withdrawal a quarter, and a 1% fee after it, kept it from turning into a wallet. I designed the flows and copy that explain those rules upfront."
+  },
+  {
+   "label": "The outcome",
+   "value": "It launched with the rules clear before anyone paid a fee: how many free withdrawals are left, when the next one unlocks, and what going over would cost."
+  }
+ ],
  "skills": [
   "Product Strategy",
   "Interaction Design",

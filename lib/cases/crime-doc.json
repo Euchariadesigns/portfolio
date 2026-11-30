@@ -3,6 +3,20 @@
  "title": "AI-Assisted, Care-Informed Crime Documentation System",
  "headline": "Making crime reporting simple, secure, and trackable for safer communities.",
  "summary": "In Nigeria, police records still live on paper, so cases get lost and victims have to tell their story again. I designed a system that turns handwritten statements into searchable records shared across stations, with AI that flags risk and patterns while officers keep the final say.",
+ "glance": [
+  {
+   "label": "The problem",
+   "value": "Nigerian police stations still keep statements on paper. Cases get lost, an offender who moves is invisible to the next station, and victims have to tell their story again."
+  },
+  {
+   "label": "What I did",
+   "value": "After a visit to a police station, I designed a system on my own: people still write their statement by hand, and AI turns it into a record any station can search, flagging risk and patterns while officers keep the final say."
+  },
+  {
+   "label": "The outcome",
+   "value": "The officers I tested it with said it would change the way they work and help bring down crime. It hasn’t been built: they told me bringing in a new system would mean a long process."
+  }
+ ],
  "skills": [
   "User Research",
   "Product Strategy",
@@ -28,7 +42,7 @@
  "meta": [
   {
    "label": "Role",
-   "value": "Solo product designer"
+   "value": "Self-initiated. Solo product designer"
   },
   {
    "label": "Timeline",
@@ -356,6 +370,21 @@
       }
      ],
      "wide": true
+    }
+   ]
+  },
+  {
+   "id": "testing",
+   "nav": "Testing",
+   "title": "Testing it with officers",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "When the design was ready, I took it back to the station and tested it with the officers there. They told me it would change the way they work, and that it could help bring down crime."
+    },
+    {
+     "t": "p",
+     "text": "They also told me it wouldn’t be built any time soon. Bringing a new system into the police would mean a long process, so for now it stays a design they’ve seen and believe in."
     }
    ]
   },

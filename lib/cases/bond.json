@@ -3,6 +3,20 @@
  "title": "Ejara Bond Investment",
  "headline": "Redefining savings as true investments.",
  "summary": "Users believed they were saving, but they were really investing in government bonds. I reframed the product from saving to investing, so people understood what they owned, how it pays out, and when.",
+ "glance": [
+  {
+   "label": "The problem",
+   "value": "People put money into what they thought was savings, but it was really government bonds. They expected easy withdrawals, and the product hid the fact that they were investing."
+  },
+  {
+   "label": "What I did",
+   "value": "I reframed it from saving to investing: “Save” became “Invest”, people chose the bonds they put money into, and clear screens showed interest rates, payout dates and when they could withdraw."
+  },
+  {
+   "label": "The outcome",
+   "value": "Some users pushed back at first, because they were used to instant access. With clearer education and expectations, adoption grew."
+  }
+ ],
  "skills": [
   "User Research",
   "Information Architecture",

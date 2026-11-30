@@ -181,9 +181,48 @@
   margin: 30px 0 0;
 }
 
+/* At a glance: the problem, what she did and what came of it, one line
+   each, on the same white card as the results (which sit right under it). */
+.cs-glance {
+  max-width: 720px;
+  margin: 24px 0 0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05);
+}
+
+.cs-glance > div {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 18px;
+  padding: 17px 22px 18px;
+}
+
+.cs-glance > div + div {
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.cs-glance dt {
+  font-size: 13px;
+  line-height: 24px;
+  color: var(--cs-ink-3);
+}
+
+.cs-glance dd {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: var(--cs-ink);
+  text-wrap: pretty;
+}
+
+.cs-glance + .cs-results {
+  margin-top: 12px;
+}
+
 .cs-results dl {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(var(--n, 3), 1fr);
   margin: 0;
   border-radius: 18px;
   background: #fff;
@@ -732,6 +771,12 @@
 
   .cs-results dl {
     grid-template-columns: 1fr;
+  }
+
+  .cs-glance > div {
+    grid-template-columns: 1fr;
+    gap: 3px;
+    padding: 15px 18px 16px;
   }
 
   .cs-results dl > div {
