@@ -1984,6 +1984,7 @@ button {
 .sf {
   margin-top: 112px;
   padding: 48px 0 32px;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   border-top: 1px solid rgba(0, 0, 0, 0.07);
   font-size: 13.5px;
   line-height: 22px;
@@ -2168,30 +2169,6 @@ button {
 }
 
 /* ---------------------------------------------------------------- Footer */
-
-.footer {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 8px 24px;
-  padding: 28px 0 40px;
-  border-top: 1px solid var(--line);
-  font-size: 13px;
-  color: var(--ink-3);
-}
-
-.footer-links {
-  display: flex;
-  gap: 18px;
-}
-
-.footer-links a {
-  transition: color 160ms ease;
-}
-
-.footer-links a:hover {
-  color: var(--ink);
-}
 
 @media (max-width: 600px) {
   .hero {
@@ -2451,10 +2428,6 @@ button {
     left: 11px;
     width: 16px;
     height: 16px;
-  }
-
-  .footer-loc {
-    display: none;
   }
 }
 

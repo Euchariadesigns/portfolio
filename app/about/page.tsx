@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import PageFade from "@/components/PageFade";
-import LagosTime from "@/components/LagosTime";
+import SiteFooter from "@/components/SiteFooter";
 import SiteNav, { RESUME } from "@/components/SiteNav";
 import "./about.css";
 
@@ -117,20 +117,7 @@ export default function AboutPage() {
           </section>
         </main>
 
-        <footer className="ab-foot">
-          <span className="ab-foot-l">
-            © 2026 Eucharia Odili
-            <LagosTime />
-          </span>
-          <span>
-            <a href="https://dribbble.com/Eucharia_Odili" target="_blank" rel="noreferrer">
-              Dribbble
-            </a>
-            <a href="https://www.linkedin.com/in/eucharia-odili-730248210/" target="_blank" rel="noreferrer">
-              LinkedIn
-            </a>
-          </span>
-        </footer>
+        <SiteFooter />
       </div>
     </PageFade>
   );

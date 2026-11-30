@@ -10,6 +10,7 @@ import { CoverInView } from "@/components/covers/Cover";
 import Rich from "@/components/case/Rich";
 import Link from "next/link";
 import PageFade from "@/components/PageFade";
+import SiteFooter from "@/components/SiteFooter";
 import ProjectIcon from "@/components/ProjectIcon";
 import { CASES, caseHref } from "@/lib/cases";
 import type { Block, Media } from "@/lib/cases";
@@ -327,18 +328,8 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
                 </svg>
               </Link>
             ) : null}
-            <div className="cs-foot">
-              <span>© 2026 Eucharia Odili</span>
-              <span>
-                <a href="https://dribbble.com/Eucharia_Odili" target="_blank" rel="noreferrer">
-                  Dribbble
-                </a>
-                <a href="https://www.linkedin.com/in/eucharia-odili-730248210/" target="_blank" rel="noreferrer">
-                  LinkedIn
-                </a>
-              </span>
-            </div>
           </footer>
+          <SiteFooter />
         </main>
       </div>
     </PageFade>

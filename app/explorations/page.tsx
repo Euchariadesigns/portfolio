@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Explorations from "@/components/explore/Explorations";
 import PageFade from "@/components/PageFade";
+import SiteFooter from "@/components/SiteFooter";
 import SiteNav from "@/components/SiteNav";
 import { explorations } from "@/lib/explorations";
 import "../work/work.css";
@@ -31,17 +32,7 @@ export default function ExplorationsPage() {
           <Explorations items={explorations} />
         </main>
 
-        <footer className="footer wk2-foot">
-          <span>© 2026 Eucharia Odili</span>
-          <span className="footer-links">
-            <a href="https://dribbble.com/Eucharia_Odili" target="_blank" rel="noreferrer">
-              Dribbble
-            </a>
-            <a href="https://www.linkedin.com/in/eucharia-odili-730248210/" target="_blank" rel="noreferrer">
-              LinkedIn
-            </a>
-          </span>
-        </footer>
+        <SiteFooter />
       </div>
     </PageFade>
   );

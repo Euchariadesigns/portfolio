@@ -143,10 +143,6 @@
   outline-offset: 3px;
 }
 
-.wk2-foot {
-  font-family: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
-}
-
 @media (max-width: 760px) {
   .wk2 {
     padding: 0 20px;

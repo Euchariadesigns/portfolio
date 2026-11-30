@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import { CoverInView } from "@/components/covers/Cover";
 import Link from "next/link";
 import PageFade from "@/components/PageFade";
+import SiteFooter from "@/components/SiteFooter";
 import SiteNav from "@/components/SiteNav";
 import { projects } from "@/lib/projects";
 import type { ProjectId } from "@/lib/projects";
@@ -92,17 +93,7 @@ export default function WorkPage() {
           </ul>
         </main>
 
-        <footer className="footer wk2-foot">
-          <span>© 2026 Eucharia Odili</span>
-          <span className="footer-links">
-            <a href="https://dribbble.com/Eucharia_Odili" target="_blank" rel="noreferrer">
-              Dribbble
-            </a>
-            <a href="https://www.linkedin.com/in/eucharia-odili-730248210/" target="_blank" rel="noreferrer">
-              LinkedIn
-            </a>
-          </span>
-        </footer>
+        <SiteFooter />
       </div>
     </PageFade>
   );

@@ -699,26 +699,6 @@
   transform: translateX(4px);
 }
 
-.cs-foot {
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  margin-top: 72px;
-  padding: 28px 0 40px;
-  border-top: 1px solid var(--cs-line);
-  font-size: 13px;
-  color: var(--cs-ink-3);
-}
-
-.cs-foot span:last-child {
-  display: flex;
-  gap: 18px;
-}
-
-.cs-foot a:hover {
-  color: var(--cs-ink);
-}
-
 /* -------------------------------------------------------------- Narrow */
 
 @media (max-width: 1000px) {
