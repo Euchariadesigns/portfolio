@@ -22,7 +22,7 @@ const PHOTOS = [1, 8, 2, 3, 4, 5, 6, 7].map((n) => `/about/${n}.webp`);
 const EXPERIENCE = [
   { role: "Systems Designer", org: "Verified Graduate Tutors", years: "2026" },
   { role: "Product Designer", org: "Keepbook", years: "2025" },
-  { role: "Mid Product Designer, Consumer Mobile App", org: "Ejara", years: "2024 – 2025" },
+  { role: "Product Designer, Consumer Mobile App", org: "Ejara", years: "2024 – 2025" },
   { role: "UI Designer", org: "CKAN (open source)", years: "2023" },
 ];
 

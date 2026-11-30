@@ -49,7 +49,7 @@ export const projects: Project[] = [
     summary: "Making savings simple for Africans who just want to set money aside without confusion.",
     org: "Ejara",
     year: "2024",
-    pitch: "I designed Goal Savings to make saving simple. 80% of users completed their goals, and it became Ejara's most-used feature.",
+    pitch: "I designed Goal Savings to make saving simple. Testing with users improved completion by 8%, and it became Ejara's most-used feature.",
     href: "/work/goal-savings",
     surface: { color: "#F6FBF3" },
     tone: "dark",

@@ -2,7 +2,7 @@
  "project": "goal-savings",
  "title": "Ejara Goal Savings",
  "headline": "Making savings simple for Africans who just want to set money aside without confusion.",
- "summary": "Ejara's users wanted to save, but the old savings product looked and felt like an investment. I designed Goal Savings to feel familiar and easy to trust, through user research, beta testing and iterative UX improvements. It reached an 80% user completion rate and became Ejara's most-used feature.",
+ "summary": "Ejara's users wanted to save, but the old savings product looked and felt like an investment. I designed Goal Savings to feel familiar and easy to trust, through user research, usability testing and iterative UX improvements. It improved goal completion by 8% and became Ejara's most-used feature.",
  "glance": [
   {
    "label": "The problem",
@@ -10,17 +10,17 @@
   },
   {
    "label": "What I did",
-   "value": "I studied the savings apps people already trusted and designed the flows to create a goal, add money, edit it and break it. In beta testing, 80% of users misread “Goal Amount”, so I rewrote the label and redesigned the savings home."
+   "value": "I studied the savings apps people already trusted and designed the flows to create a goal, add money, edit it and break it. I planned and ran usability testing with 10 users; 8 of them misread “Goal Amount”, so I rewrote the label and redesigned the savings home."
   },
   {
    "label": "The outcome",
-   "value": "About 80% of users reached their goal amount or date, and Goal Savings became the most-used product across Ejara’s releases."
+   "value": "Iterating on what testers showed us improved Goal Savings completion by 8%, and it became the most-used product across Ejara’s releases."
   }
  ],
  "results": [
   {
-   "value": "80%",
-   "label": "of users reached their goal amount or date"
+   "value": "+8%",
+   "label": "goal completion, after iterating on usability testing"
   },
   {
    "value": "#1",
@@ -172,15 +172,15 @@
   {
    "id": "beta",
    "nav": "Testing",
-   "title": "Beta testing with users",
+   "title": "Usability testing with users",
    "blocks": [
     {
      "t": "p",
-     "text": "I wanted to test what we designed as quickly as possible so i requested for a beta testing, which was done with some of our active users in the previous app version. We watched them use the app, listen to their complain and watched their body language."
+     "text": "I wanted to test what we designed as quickly as possible, so I planned and ran usability testing with 10 of our active users from the previous app version. We watched them use the app, listened to their complaints and watched their body language."
     },
     {
      "t": "p",
-     "text": "About 80% of them misunderstood the label “Goal Amount.” They thought it meant how much they wanted to save right now, not the total they needed to reach the goal."
+     "text": "8 of the 10 misunderstood the label “Goal Amount.” They thought it meant how much they wanted to save right now, not the total they needed to reach the goal."
     },
     {
      "t": "p",
@@ -199,7 +199,7 @@
    "blocks": [
     {
      "t": "p",
-     "text": "The first screen highlights the label change for the target field, updated based on feedback from beta testing. It was revised from ‘Goal Amount’ to the clearer label: *How much do you need for this goal?*"
+     "text": "The first screen highlights the label change for the target field, updated based on feedback from usability testing. It was revised from ‘Goal Amount’ to the clearer label: *How much do you need for this goal?*"
     },
     {
      "t": "p",
@@ -243,7 +243,7 @@
     },
     {
      "t": "p",
-     "text": "70% of users chose goal durations of three months or less. And about 80% of them either reached their target amount, their target date, rarely both."
+     "text": "70% of users chose goal durations of three months or less. Most of them reached either their target amount or their target date, but rarely both."
     },
     {
      "t": "p",
@@ -285,7 +285,7 @@
      "t": "list",
      "items": [
       "Goal Savings became the most-used product across all releases following iterative improvements",
-      "Eliminated 80% user confusion through terminology refinement and UX improvements"
+      "Improved Goal Savings completion by 8% through iteration on real feedback from usability testing"
      ],
      "big": true,
      "color": "#088a78"
