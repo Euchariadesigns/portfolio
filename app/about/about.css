@@ -19,9 +19,11 @@
   padding: 64px 0 8px; /* the footer's margin does the rest */
 }
 
+/* Title, words and facts sit in the site's reading column (720px, centred, as
+   on the home page and in the footer), under the full-width nav and photos. */
 .ab-title {
-  max-width: 760px;
-  margin: 0 0 48px;
+  max-width: 720px;
+  margin: 0 auto 48px;
   font-family: var(--font-name), Georgia, serif;
   font-size: 34px;
   font-weight: 400;
@@ -72,8 +74,8 @@
 }
 
 .ab-copy {
-  max-width: 655px;
-  margin-top: 56px;
+  max-width: 720px;
+  margin: 56px auto 0;
 }
 
 .ab-copy p {
@@ -95,8 +97,8 @@
 
 /* The facts, compact. */
 .ab-facts {
-  max-width: 655px;
-  margin-top: 48px;
+  max-width: 720px;
+  margin: 48px auto 0;
   padding-top: 28px;
   border-top: 1px solid rgba(0, 0, 0, 0.07);
 }
